@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e9e9e9;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+}
+
+.left {
+    flex: 3;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.right {
+    flex: 1;
+}
+
+.add-product {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.add-product input {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.add-product button {
+    padding: 15px 30px;
+    border: none;
+    background: #2d89d0;
+    color: white;
+    border-radius: 5px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.product {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-top: 1px solid #ddd;
+}
+
+.count {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.centering-count {
+    padding-right: 25px;
+}
+
+.count span {
+    background: #eee;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+.minus,
+.plus {
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.minus {
+    background: #d83a3a;
+}
+
+.plus {
+    background: #2dbf47;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.actions button {
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete {
+    background: #d83a3a;
+    color: white;
+    border: none;
+}
+
+.product input {
+    padding: 8px;
+    border: 1px solid #4aa3ff;
+    border-radius: 3px;
+}
+
+.product-name {
+    width: 200px;
+}
+
+.box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.box h2 {
+    margin-bottom: 15px;
+}
+
+.badge-item {
+    display: inline-block;
+    background: #eee;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+.badge-item span {
+    background: orange;
+    color: white;
+    border-radius: 50%;
+    padding: 5px 10px;
+}
+
+.done {
+    text-decoration: line-through;
+}
+
+
+.author-badge {
+    position: fixed;
+    left: 20px;
+    bottom: 0;
+    background: #5b2a86;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 15px 15px 0 0;
+    transition: 0.4s;
+    overflow: hidden;
+}
+
+.author-name {
+    opacity: 0;
+    margin-top: 10px;
+    transition: 0.4s;
+}
+
+.author-badge:hover {
+    background: #8e44ad;
+    transform: translateY(-20px);
+}
+
+.author-badge:hover .author-name {
+    opacity: 1;
+}
+
+button {
+    position: relative;
+}
+
+button::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    left: 50%;
+    bottom: 30px;
+    transform: translateX(-50%) scale(0.5);
+    background: #5b2a86;
+    color: white;
+
+    padding: 8px 12px;
+    border-radius: 10px;
+
+    opacity: 0;
+    transition: 0.3s;
+    pointer-events: none;
+    z-index: 1;
+}
+
+button:hover::after {
+    opacity: 1;
+    font-size: 30px;
+}
+
+@media (max-width: 650px) {
+    .container {
+        flex-direction: column;
+    }
+}
+
+@media print {
+
+    .author-badge {
+        background: white;
+        color: #5b2a86;
+        border: 2px solid #5b2a86;
+    }
+
+    .author-badge::before {
+        content: "Іванина Ольга";
+    }
+
+}

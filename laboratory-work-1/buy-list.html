@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy List</title>
+
+    <link rel="stylesheet" href="buy-list.css">
+</head>
+<body>
+
+<div class="container">
+<div class="left">
+
+    <div class="add-product">
+        <input type="text" placeholder="Назва товару">
+        <button data-tooltip="Додати товар">Додати</button>
+    </div>
+
+    <div class="product">
+        <span class="product-name done">Помідори</span>
+
+        <div class="count centering-count">
+            <span>2</span>
+        </div>
+
+        <div class="actions">
+            <button data-tooltip="Статус">Не куплено</button>
+        </div>
+    </div>
+
+    <div class="product">
+        <span class="product-name">Печиво</span>
+
+        <div class="count">
+            <button class="minus" data-tooltip="Зменшити">-</button>
+            <span>2</span>
+            <button class="plus" data-tooltip="Збільшити">+</button>
+        </div>
+
+        <div class="actions">
+            <button data-tooltip="Статус">Куплено</button>
+            <button class="delete" data-tooltip="Видалити">x</button>
+        </div>
+    </div>
+
+    <div class="product">
+        <input type="text" class="product-name" value="Сир">
+
+        <div class="count">
+            <button class="minus" data-tooltip="Зменшити">-</button>
+            <span>1</span>
+            <button class="plus" data-tooltip="Збільшити">+</button>
+        </div>
+
+        <div class="actions">
+            <button data-tooltip="Статус">Куплено</button>
+            <button class="delete" data-tooltip="Видалити">x</button>
+        </div>
+    </div>
+
+</div>
+    <div class="right">
+        <div class="box">
+            <h2>Залишилося</h2>
+
+            <div class="badge-item">
+                Печиво <span>2</span>
+            </div>
+
+            <div class="badge-item">
+                Сир <span>1</span>
+            </div>
+        </div>
+
+        <div class="box">
+            <h2>Куплено</h2>
+
+            <div class="badge-item done">
+                Помідори <span>2</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="author-badge">
+    Buy List
+
+    <div class="author-name">
+        Іванина Ольга
+    </div>
+</div>
+
+</body>
+</html>
