@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy List</title>
+
+    <link rel="stylesheet" href="buy-list.css">
+</head>
+<body>
+
+<div class="container">
+<div class="left">
+
+    <div class="add-product">
+        <input id="productInput" type="text" placeholder="Назва товару">
+        <button id="addProductBtn" data-tooltip="Додати товар">Додати</button>
+    </div>
+
+    <div id="productsList"></div>
+
+</div>
+    <div class="right">
+        <div class="box">
+            <h2>Залишилося</h2>
+            <div id="notBoughtStats"></div>
+        </div>
+
+        <div class="box">
+            <h2>Куплено</h2>
+            <div id="boughtStats"></div>
+        </div>
+    </div>
+</div>
+
+<div class="author-badge">
+    Buy List
+
+    <div class="author-name">
+        Іванина Ольга Олександрівна
+    </div>
+</div>
+<script src="buy-list.js"></script>
+</body>
+</html>
